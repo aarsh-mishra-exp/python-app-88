@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-app-88
+  description: Python app that displays time - named python-app-88
+  annotations:
+    github.com/project-slug: LuC-9/python-app-88
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
